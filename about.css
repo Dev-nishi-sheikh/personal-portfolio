@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+}
+.card-title h3{
+    font-size: 26px;
+ }
+  .card-text p{
+    font-size: 18px;
+ }
